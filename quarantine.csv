@@ -1,0 +1,4 @@
+﻿order_id,customer_id,product_id,reason_code,source_batch
+O010,C999,P002,INVALID_DISCOUNT|INVALID_CUSTOMER_ID,orders_batch_2.csv
+O011,C001,P999,INVALID_DATE|INVALID_QUANTITY|INVALID_PRODUCT_ID,orders_batch_2.csv
+O012,C005,P005,INVALID_QUANTITY|INVALID_UNIT_PRICE,orders_batch_2.csv

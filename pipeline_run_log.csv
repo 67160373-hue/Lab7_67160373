@@ -1,0 +1,6 @@
+﻿run_id,batch,started_at,ended_at,rows_read,rows_valid,rows_rejected,rows_duplicated,rows_loaded,status
+1,orders_batch_1.csv,2026-08-18 08:52:14.930384,2026-08-18 08:52:15.027911,7,7,0,0,7,SUCCESS
+2,orders_batch_1.csv,2026-08-18 08:52:25.528243,2026-08-18 08:52:25.568573,7,7,0,0,7,SUCCESS
+3,orders_batch_1.csv,2026-08-18 08:52:41.468790,2026-08-18 08:52:41.497911,7,7,0,0,7,SUCCESS
+4,orders_batch_2.csv,2026-08-18 08:52:48.668596,2026-08-18 08:52:48.742821,6,3,3,0,3,SUCCESS
+5,orders_batch_3.csv,2026-08-18 08:52:53.846220,2026-08-18 08:52:53.920858,6,6,0,0,6,SUCCESS
